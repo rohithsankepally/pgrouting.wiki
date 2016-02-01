@@ -10,6 +10,8 @@ Welcome to the pgrouting wiki for contraction!
 | Return setof record instead of returning pgr_contracted_blob | TODO |
 | Convert integer to int64_t in the C/C++ structures| TODO |
 | Convert integer to int64_t where applicable | TODO |
+| Typecheck for innersql of contraction query | TODO |
+| Return ostringstream to the contraction driver | TODO |
 | -------------------------------------- | --------- |
 
 
