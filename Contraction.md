@@ -5,11 +5,11 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| revcost to reverse_cost                | TODO |
+| revcost to reverse_cost                | DONE |
 | remove has_rcost and add directed flag to the query | TODO |
 | Return setof record instead of returning pgr_contracted_blob | TODO |
-| Convert integer to int64_t in the C/C++ structures| TODO |
-| Convert integer to int64_t where applicable | TODO |
+| Convert integer to int64_t in the C/C++ structures| DONE |
+| Convert integer to int64_t where applicable | DONE |
 | Typecheck for innersql of contraction query | TODO |
 | Return ostringstream to the contraction driver | TODO |
 | -------------------------------------- | --------- |
