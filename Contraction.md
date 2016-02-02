@@ -11,7 +11,7 @@ Welcome to the pgrouting wiki for contraction!
 | Convert integer to int64_t in the C/C++ structures| DONE |
 | Convert integer to int64_t where applicable | DONE |
 | Typecheck for innersql of contraction query | DONE |
-| Return ostringstream to the contraction driver | TODO |
+| Return ostringstream to the contraction driver | DONE |
 | -------------------------------------- | --------- |
 
 
