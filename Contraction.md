@@ -14,10 +14,11 @@ Welcome to the pgrouting wiki for contraction!
 ## STEPS
 
  - Cleanup includes
-    -- delete unused includes in contractGraph_driver.cpp
-    -- add used includes in contractGraph_driver.cpp
-
-
+    * delete unused includes in contractGraph_driver.cpp
+    * add used includes in contractGraph_driver.cpp
+ - Return ostream's
+    * var << value
+    * Do this whatever the function we are calling.
 
 
 
