@@ -14,9 +14,8 @@ Welcome to the pgrouting wiki for contraction!
 ## STEPS
 
  - Cleanup includes
-    -In contractGraph_driver.cpp 
-    * delete unused includes
-    * add used includes
+    * delete unused includes in contractGraph_driver.cpp
+    * add used includes in contractGraph_driver.cpp
 
 
 
