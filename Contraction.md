@@ -14,7 +14,7 @@ Welcome to the pgrouting wiki for contraction!
 ## STEPS
 
  - Cleanup includes
-* step1
+- step1
 
 
 
