@@ -11,6 +11,10 @@ Welcome to the pgrouting wiki for contraction!
 | Make the call on directed graph | --------- |
 | Make the call on undirected graph| --------- |
 | Make both calls at the same time | --------- |
+| Check the style: contractGraph.c | --------- |
+| Check the style: contractGraph_driver.h | --------- |
+| Check the style: contractGraph_driver.cpp | --------- |
+
 ## STEPS
 
  - Cleanup includes
@@ -19,6 +23,18 @@ Welcome to the pgrouting wiki for contraction!
  - Return ostream's
     * var << value
     * Do this whatever the function we are calling.
+ - Check style
+```
+tools/cpplint.py src/contraction/src/contractGraph.c
+```
+ - Clean style do necessary steps to delete this kind of errors:
+    * Line ends in whitespace.
+    * Should have a space between // and comment
+    * Lines should be <= 80 characters long  
+    * Missing space before ( 
+  - the errors about include order, please ignore
+  - th Using C-style cast error on C file ignore, but please fix on C++
+
 
 
 
