@@ -13,7 +13,8 @@ Welcome to the pgrouting wiki for contraction!
 | make both calls at the same time | --------- |
 ## STEPS
 
- - s1
+ - Cleanup includes
+* step1
 
 
 
