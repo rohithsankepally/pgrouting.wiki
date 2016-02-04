@@ -10,7 +10,7 @@ Welcome to the pgrouting wiki for contraction!
 | Return ostream's | --------- |
 | Make the call on directed graph | --------- |
 | Make the call on undirected graph| --------- |
-| make both calls at the same time | --------- |
+| Make both calls at the same time | --------- |
 ## STEPS
 
  - Cleanup includes
