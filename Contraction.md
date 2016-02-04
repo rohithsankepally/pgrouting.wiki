@@ -1,13 +1,27 @@
 Welcome to the pgrouting wiki for contraction!
 
-#Things todo
+# PLAN feb-4 overall STATUS:________   Completed Date:
 
+## TODO
 
 |TODO | status
 | -------------------------------------- | --------- |
+| -------------------------------------- | --------- |
+
+## STEPS
+
+ - s1
+
+
+
+
+
+# TODO COMPLETED feb-2
+|TODO | status
+| -------------------------------------- | --------- |
 | revcost to reverse_cost                | DONE |
-| remove has_rcost and add directed flag to the query | TODO |
-| Return setof record instead of returning pgr_contracted_blob | TODO |
+| remove has_rcost and add directed flag to the query | DONE |
+| Return setof record instead of returning pgr_contracted_blob | DONE |
 | Convert integer to int64_t in the C/C++ structures| DONE |
 | Convert integer to int64_t where applicable | DONE |
 | Typecheck for innersql of contraction query | DONE |
@@ -15,7 +29,7 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 
 
-# plan is:
+# plan COMPLETED feb-2:
  - git commit -a -m 'saving before generating template'
  - edit create.sh
  - generate files
