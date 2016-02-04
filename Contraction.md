@@ -5,6 +5,7 @@ Welcome to the pgrouting wiki for contraction!
 ## TODO
 
 |TODO | status
+| -------------------------------------- | --------- |
 | Cleanup includes | --------- |
 | Return ostream's | --------- |
 | Make the call on directed graph | --------- |
