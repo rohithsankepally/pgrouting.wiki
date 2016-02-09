@@ -11,9 +11,9 @@ Welcome to the pgrouting wiki for contraction!
 | Make the call on directed graph | --------- |
 | Make the call on undirected graph| --------- |
 | Make both calls at the same time | --------- |
-| Check the style: contractGraph.c | --------- |
-| Check the style: contractGraph_driver.h | --------- |
-| Check the style: contractGraph_driver.cpp | --------- |
+| Check the style: contractGraph.c | DONE |
+| Check the style: contractGraph_driver.h | DONE |
+| Check the style: contractGraph_driver.cpp | DONE |
 | https://github.com/pgRouting/pgrouting/pull/483/files | DONE |
 
 ## STEPS
