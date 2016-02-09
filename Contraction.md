@@ -7,9 +7,9 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | Cleanup includes | DONE |
-| Return ostream's | --------- |
+| Return ostream's | DONE |
 | Make the call on directed graph | --------- |
-| Make the call on undirected graph| --------- |
+| Make the call on undirected graph| DONE |
 | Make both calls at the same time | --------- |
 | Check the style: contractGraph.c | DONE |
 | Check the style: contractGraph_driver.h | DONE |
