@@ -7,11 +7,11 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | Add a new class which serves as a baseGraph for contraction | --------- |
+| Make the call on directed graph | --------- |
+| Make both calls at the same time | --------- |
 | Cleanup includes | DONE |
 | Return ostream's | DONE |
-| Make the call on directed graph | --------- |
 | Make the call on undirected graph| DONE |
-| Make both calls at the same time | --------- |
 | Check the style: contractGraph.c | DONE |
 | Check the style: contractGraph_driver.h | DONE |
 | Check the style: contractGraph_driver.cpp | DONE |
