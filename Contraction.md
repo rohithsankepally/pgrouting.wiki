@@ -1,4 +1,13 @@
 Welcome to the pgrouting wiki for contraction!
+##VICKY's TODO
+
+(this must remain on top of the file)
+
+|TODO | status
+| -------------------------------------- | --------- |
+| convert baseGraph to be  template | --------- |
+
+
 
 # PLAN feb-9 overall STATUS:__________   Completed Date:
 
@@ -9,6 +18,7 @@ Welcome to the pgrouting wiki for contraction!
 | Make the call on directed graph | --------- |
 | Make both calls at the same time | --------- |
 | Add a new class which serves as a baseGraph for contraction | --------- |
+| Check the style: pgr_contract.hpp | --------- |
 
 ## STEPS
 
