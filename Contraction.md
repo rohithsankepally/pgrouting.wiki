@@ -6,6 +6,7 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
+| Add a new class which serves as a baseGraph for contraction | --------- |
 | Cleanup includes | DONE |
 | Return ostream's | DONE |
 | Make the call on directed graph | --------- |
