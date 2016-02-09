@@ -16,7 +16,8 @@ Welcome to the pgrouting wiki for contraction!
     * If you modified a function, then add the function with a different name in pgr_contractionGraph.hpp
     * and use the function with the modified name 
 
-# PLAN feb-4 overall STATUS:COMPLETED   Completed Date:09/02/2016
+# PLAN feb-4 overall STATUS:COMPLETED   
+# Completed Date:09/02/2016
 
 ## TODO
 
