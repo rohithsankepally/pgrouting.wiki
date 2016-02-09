@@ -14,6 +14,7 @@ Welcome to the pgrouting wiki for contraction!
 | Check the style: contractGraph.c | --------- |
 | Check the style: contractGraph_driver.h | --------- |
 | Check the style: contractGraph_driver.cpp | --------- |
+| https://github.com/pgRouting/pgrouting/pull/483/files | --------- |
 
 ## STEPS
 
