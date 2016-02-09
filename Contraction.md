@@ -37,6 +37,12 @@ tools/cpplint.py src/contraction/src/contractGraph.c
   - the errors about include order, please ignore
   - th Using C-style cast error on C file ignore, but please fix on C++
 
+- Add a new class which serves as a baseGraph for contraction:
+    * make a fresh copy of baseGraph into pgr_contractionGraph.hpp.
+    * make a diff of the "baseGraph.hpp" you were using before tying to glue with pgr_contractionGraph.hpp
+    * If you modified a function, then add the function with a different name in pgr_contractionGraph.hpp
+    * and use the function with the modified name 
+
 
 
 
