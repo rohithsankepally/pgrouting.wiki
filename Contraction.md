@@ -6,6 +6,8 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
+| Make the call on directed graph | --------- |
+| Make both calls at the same time | --------- |
 | Add a new class which serves as a baseGraph for contraction | --------- |
 
 ## STEPS
