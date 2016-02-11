@@ -17,8 +17,10 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Make the call on directed graph | --------- |
 | Make both calls at the same time | --------- |
-| Add a new class which serves as a baseGraph for contraction | --------- |
 | Check the style: pgr_contract.hpp | --------- |
+| Wrapping the functions into pgr_contract class | DONE |
+| Add a new class which serves as a baseGraph for contraction | DONE |
+
 
 ## STEPS
 
