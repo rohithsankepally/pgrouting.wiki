@@ -15,6 +15,7 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
+| Test contraction on sample data(graph #1,graph #2,graph #3,graph #4),starting from different points and verify the results | --------- |
 | Make the call on directed graph | --------- |
 | Make both calls at the same time | --------- |
 | Check the style: pgr_contract.hpp | --------- |
