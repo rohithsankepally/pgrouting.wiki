@@ -31,6 +31,11 @@ Welcome to the pgrouting wiki for contraction!
     * If you modified a function, then add the function with a different name in pgr_contractionGraph.hpp
     * and use the function with the modified name 
 
+- Testing contraction on sample data
+    * start with small graphs(from a graph size of one edge).
+    * do it by hand and verify it with the output of the algorithm.
+    * Do the same with the four graphs(graph #1,graph #2,graph #3,graph #4) of the sample data and verify the     same
+
 # PLAN feb-4 overall STATUS:COMPLETED  Completed Date:09/02/2016
 
 ## TODO
