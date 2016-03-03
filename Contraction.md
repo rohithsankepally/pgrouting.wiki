@@ -7,6 +7,16 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | convert baseGraph to be  template | --------- |
 
+# PLAN march-3 overall STATUS:__________   Completed Date:
+
+## TODO
+
+|TODO | status
+| -------------------------------------- | --------- |
+| C++ Check that contraction_order elements are valid  | --------- |
+
+
+
 
 
 # PLAN feb-9 overall STATUS:__________   Completed Date:
