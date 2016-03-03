@@ -14,9 +14,11 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | C++ Check that contraction_order elements are valid  | --------- |
-
-
-
+| C++ Check that max_cycles is atleast one  | --------- |
+| C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
+| C++ Comment about the public functions used  | --------- |
+| C++ Surround  the functions used for linear contraction with #if 0  #endif  | --------- |
+| C++ Implement "<<" operator for the base graph  | --------- |
 
 
 # PLAN feb-9 overall STATUS:__________   Completed Date:
