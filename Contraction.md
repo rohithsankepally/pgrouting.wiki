@@ -16,7 +16,7 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Check that contraction_order elements are valid  | --------- |
 | C++ Check that max_cycles is atleast one  | --------- |
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
-| C++ The Vertex_c class will have removed_vertices<V> to store removed vertices | --------- |
+| C++ The Vertex_c class will include std::deque <V> to store removed vertices | --------- |
 | C++ Addition of "removed" flag to the Vertex_c class to assess its logical removal | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- | 
 | C++ Comment about the public functions used  | DONE |
