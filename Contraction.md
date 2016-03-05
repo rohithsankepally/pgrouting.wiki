@@ -19,7 +19,7 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ The Vertex_c class will include std::deque \<V> to store removed vertices | --------- |
 | C++ Addition of "removed" flag to the Vertex_c class to assess its logical removal | --------- |
-| C++ Asserting preconditions and postconditions of contraction | --------- | 
+| C++ Asserting preconditions and postconditions of contraction | --------- |  
 | C++ Comment about the public functions used  | DONE |
 | C++ Surround  the functions used for linear contraction with #if 0  #endif  | DONE |
 | C++ Implement "<<" operator for the base graph  | DONE |
