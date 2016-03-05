@@ -16,10 +16,25 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Check that contraction_order elements are valid  | --------- |
 | C++ Check that max_cycles is atleast one  | --------- |
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
+| C++ Addition of "removed" flag to the Vertex_c class to assess its logical removal | --------- |
+| C++ Asserting preconditions and postconditions of contraction | --------- | 
 | C++ Comment about the public functions used  | DONE |
 | C++ Surround  the functions used for linear contraction with #if 0  #endif  | DONE |
 | C++ Implement "<<" operator for the base graph  | DONE |
 
+## STEPS
+contract(v1,v2): v2 is being contracted to v1
+
+- Preconditions of contraction:
+    * assert( v1.isNotLogicallyDeleted());
+    * assert( v2.isNotLogicallyDeleted());
+
+- Postconditions of contraction:
+    * assert(v1.isLogicallyDeleted());
+    * assert(v2.isNotLogicallyDeleted());
+    * assert(v2.hasInRemovedVertices(v1.id));
+    * debugVertex = v1;
+    * assert(v2,hasAllRemovedVerticesof(debugVertex);
 
 # PLAN feb-9 overall STATUS:__________   Completed Date:
 
