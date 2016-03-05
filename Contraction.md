@@ -23,7 +23,7 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Implement "<<" operator for the base graph  | DONE |
 
 ## STEPS
-contract(v1,v2): v2 is being contracted to v1
+  contract(v1,v2): v2 is being contracted to v1
 
 - Preconditions of contraction:
     * assert( v1.isNotLogicallyDeleted());
@@ -34,7 +34,7 @@ contract(v1,v2): v2 is being contracted to v1
     * assert(v2.isNotLogicallyDeleted());
     * assert(v2.hasInRemovedVertices(v1.id));
     * debugVertex = v1;
-    * assert(v2,hasAllRemovedVerticesof(debugVertex);
+    * assert(v2.hasAllRemovedVerticesof(debugVertex);
 
 # PLAN feb-9 overall STATUS:__________   Completed Date:
 
