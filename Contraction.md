@@ -7,7 +7,8 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | convert baseGraph to be  template | --------- |
 
-# PLAN march-3 overall STATUS:__________   Completed Date:
+
+# PLAN march-29 overall STATUS:__________   Completed Date:
 
 ## TODO
 
@@ -20,6 +21,15 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |  
+
+
+
+# PLAN march-3 overall STATUS: COMPLETED   Completed Date: march-29
+
+## TODO
+
+|TODO | status
+| -------------------------------------- | --------- | 
 | C++ Addition of "removed" flag to the Vertex_c class to assess its logical removal | DONE |
 | C++ Check that contraction_order elements are valid  | DONE |
 | C++ Check that max_cycles is atleast one  | DONE |
