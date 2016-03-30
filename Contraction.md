@@ -16,12 +16,11 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | C++ Identifiers class +, -, *, == | --------- |
 | C++ Define the contractionType enumerator in pgr_contract class | --------- |
-| C++ Change class and variables names according to google cpp style | --------- |
-| C++ Remove cpp lint errors on the Identifiers class | --------- |
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |  
-
+| C++ Change class and variables names according to google cpp style | DONE |
+| C++ Remove cpp lint errors on the Identifiers class | DONE |
 
 
 # PLAN march-3 overall STATUS: COMPLETED   Completed Date: march-29
