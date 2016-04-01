@@ -18,7 +18,6 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Add documentation to the Identifier class | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
 | C++ Make the Contraction_types class | --------- |
-| C++ Define the contractionType enumerator in pgr_contract class | --------- |
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
