@@ -14,6 +14,7 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
+| C++ Add is_dead_end() function to the pgr_contract class | --------- |
 | C++ Identifiers class +, -, *, == | --------- |
 | C++ Add documentation to the Identifier class | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
