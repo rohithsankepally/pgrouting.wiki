@@ -17,10 +17,10 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Identifiers class +, -, *, == | --------- |
 | C++ Add documentation to the Identifier class | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
-| C++ Make the Contraction_types class | --------- |
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
+| C++ Make the Contraction_types class | DONE |
 | C++ Change names of file with upper case to a name without uppercase | DONE |
 | C++ Change class and variables names according to google cpp style | DONE |
 | C++ Remove cpp lint errors on the Identifiers class | DONE |
