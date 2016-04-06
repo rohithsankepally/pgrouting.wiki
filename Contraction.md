@@ -21,7 +21,7 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
-| C++ Change names of file with upper case to a name without uppercase | --------- |
+| C++ Change names of file with upper case to a name without uppercase | DONE |
 | C++ Change class and variables names according to google cpp style | DONE |
 | C++ Remove cpp lint errors on the Identifiers class | DONE |
 
