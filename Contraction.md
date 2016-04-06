@@ -26,6 +26,28 @@ Welcome to the pgrouting wiki for contraction!
 | C++ Change class and variables names according to google cpp style | DONE |
 | C++ Remove cpp lint errors on the Identifiers class | DONE |
 
+## STEPS
+
+Pgr_contract::DisconnectVertex(V v) {
+pgassert(is_connected(v));
+pgassert(is_dead_end(v));
+
+<do some bookkeeping>
+pgr_connectionGraph.disconnect_vertex ( v );
+
+pgassert(!is_connected(v));
+}
+
+Pgr_contract::getDeadEndSet(mygraph g) {
+cycle the Vertices, and use 
+is_dead_end(v);
+when true it add is to the Identifiers Set
+and return the set;
+}
+
+bool is_dead_end(v) {
+return dead_end_vertices.has(v)
+}
 
 # PLAN march-3 overall STATUS: COMPLETED   Completed Date: march-29
 
