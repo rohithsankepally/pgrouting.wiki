@@ -15,6 +15,8 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | C++ Add is_dead_end() function to the pgr_contract class | --------- |
+| C++ Add getDeadEndSet() function to the pgr_contract class | --------- |
+| C++ Add disconnectVertex(V v) function to the pgr_contract class | --------- |
 | C++ Identifiers class +, -, *, == | --------- |
 | C++ Add documentation to the Identifier class | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
@@ -28,7 +30,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ## STEPS
 
-Pgr_contract::DisconnectVertex(V v) {
+Pgr_contract::disconnectVertex(V v) {
 pgassert(is_connected(v));
 pgassert(is_dead_end(v));
 
