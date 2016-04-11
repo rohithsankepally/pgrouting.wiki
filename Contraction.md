@@ -15,6 +15,12 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
+| C++ Move the documentation of identifiers class to the class definition | --------- |
+| C++ Add a function that returns the set of adjacent vertices | --------- |
+| C++ Add a function to the contraction graph class which tells us the connectivity of a vertex | --------- |
+| C++ Change sql vertices to an array of forbidden vertices | --------- |
+| C++ Perform unit tests on dead end vertices | --------- |
+| C++ Change the vertex class and the edge class | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge> removed_edges_c | DONE |
@@ -49,6 +55,14 @@ and return the set;
 
 bool is_dead_end(v) {
 return dead_end_vertices.has(v)
+}
+
+Vertex_c {
+id,removed_vertices = {}
+}
+
+Edge_c {
+id,removed_vertices = {}
 }
 
 # PLAN march-3 overall STATUS: COMPLETED   Completed Date: march-29
