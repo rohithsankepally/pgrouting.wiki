@@ -14,14 +14,14 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
+| C++ Asserting preconditions and postconditions of contraction | --------- |
+| C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
+| C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
+| C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
 | C++ Add is_dead_end() function to the pgr_contract class | DONE |
 | C++ Add getDeadEndSet() function to the pgr_contract class | DONE |
 | C++ Add disconnectVertex(V v) function to the pgr_contract class | DONE |
 | C++ Add documentation to the Identifier class | DONE |
-| C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
-| C++ Change std::map<int64_t, Edge> removed_edges_c to  std::deque<Edge_c> removed_edges_c | --------- |
-| C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
-| C++ Asserting preconditions and postconditions of contraction | --------- |
 | C++ Identifiers class +, -, *, == | DONE |
 | C++ Make the Contraction_types class | DONE |
 | C++ Change names of file with upper case to a name without uppercase | DONE |
