@@ -6,6 +6,7 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | convert baseGraph to be  template | --------- |
+| Review the array_input.c file | --------- |
 
 
 # PLAN march-29 overall STATUS:__________   Completed Date:
