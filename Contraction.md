@@ -15,6 +15,7 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
+| C++ pgTAP tests on changing the condition on the number of dimensions in array_input.c  | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
 | C++ Move the documentation of identifiers class to the class definition | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
