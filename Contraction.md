@@ -17,9 +17,9 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
 | C++ Move the documentation of identifiers class to the class definition | --------- |
-| C++ Add a function that returns the set of adjacent vertices | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
+| C++ Add a function that returns the set of adjacent vertices | DONE |
 | C++ Add a function to the contraction graph class which tells us the connectivity of a vertex | DONE |
 | C++ Change sql vertices to an array of forbidden vertices | DONE |
 | C++ Perform unit tests on dead end vertices | DONE |
