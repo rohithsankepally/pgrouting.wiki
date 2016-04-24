@@ -9,17 +9,24 @@ Welcome to the pgrouting wiki for contraction!
 | Review the array_input.c file | --------- |
 
 
-# PLAN march-29 overall STATUS:__________   Completed Date:
-
-## TODO
-
+# PLAN April-24 overall STATUS:__________   Completed Date:
 |TODO | status
 | -------------------------------------- | --------- |
+| GITTER Discussion in GITTER on Base Graph  | --------- |
+| Read the documentation of Base graph class  | --------- |
 | C++ pgTAP tests on changing the condition on the number of dimensions in array_input.c  | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
 | C++ Move the documentation of identifiers class to the class definition | --------- |
 | C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
 | C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
+
+
+# PLAN march-29 overall STATUS: COMPLETED  Completed Date: April 23,2016
+
+## TODO
+
+|TODO | status
+| -------------------------------------- | --------- |
 | C++ Add a function that returns the set of adjacent vertices | DONE |
 | C++ Add a function to the contraction graph class which tells us the connectivity of a vertex | DONE |
 | C++ Change sql vertices to an array of forbidden vertices | DONE |
