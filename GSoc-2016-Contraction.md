@@ -12,7 +12,7 @@ Welcome to the pgrouting wiki for contraction!
 # PLAN April-24 overall STATUS:__________   Completed Date:
 |TODO | status
 | -------------------------------------- | --------- |
-| GITTER Discussion in GITTER on Base Graph  | --------- |
+| GITTER Discussion on Base Graph  | --------- |
 | Read the documentation of Base graph class  | --------- |
 | C++ pgTAP tests on changing the condition on the number of dimensions in array_input.c  | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
