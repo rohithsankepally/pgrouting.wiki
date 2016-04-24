@@ -5,7 +5,7 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| convert baseGraph to be  template | --------- |
+| convert baseGraph to be  template | ON PRGRESS |
 | Review the array_input.c file | --------- |
 
 
