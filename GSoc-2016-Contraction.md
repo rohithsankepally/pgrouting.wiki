@@ -8,8 +8,15 @@ Welcome to the pgrouting wiki for contraction!
 | convert baseGraph to be  template | ON PRGRESS |
 | Review the array_input.c file | --------- |
 
+# Table of Contents
+[April-24](#april-24)
 
-# PLAN April-24 overall STATUS:__________   Completed Date:
+# April-24
+
+* Plan date: April-24
+* overall STATUS: PENDING
+* Completed Date:
+
 |TODO | status
 | -------------------------------------- | --------- |
 | GITTER Discussion on Base Graph  | --------- |
