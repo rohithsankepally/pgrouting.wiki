@@ -9,10 +9,12 @@ Welcome to the pgrouting wiki for contraction!
 | Review the array_input.c file | --------- |
 
 # Table of Contents
-[April-24](#april-24)
+
+##Plans
+ - [April-24](#april-24)
 
 
-
+#April-24
 * Plan date: April-24
 * overall STATUS: PENDING
 * Completed Date:
