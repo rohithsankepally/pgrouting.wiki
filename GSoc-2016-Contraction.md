@@ -10,7 +10,7 @@ Welcome to the pgrouting wiki for contraction!
 
 # Table of Contents
 
-[Plans](#Plans)
+[Plans](#plans)
  - [April-24](#april-24)
 
 #Plans
