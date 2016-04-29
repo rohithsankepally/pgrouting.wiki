@@ -10,8 +10,8 @@ Welcome to the pgrouting wiki for contraction!
 
 # Table of Contents
 
-[Plans](#plans)
- - [April-24](#april-24)
+ - [Plans](#plans)
+   * [April-24](#april-24)
 
 #Plans
 
