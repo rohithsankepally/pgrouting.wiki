@@ -199,3 +199,10 @@ tools/cpplint.py src/contraction/src/contractGraph.c
    - like putting the correct names and putting them in the contraction directory
    - add funnyDijkstra to the repo while we work
    - but after all movements are finish you delete it from the repo
+
+
+# References
+ - CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
+ - Bjarne Stroustrup - The Essence of C++ https://www.youtube.com/watch?v=86xWVb4XIyE
+ - Bjarne Stroustrup - C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
+ - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
