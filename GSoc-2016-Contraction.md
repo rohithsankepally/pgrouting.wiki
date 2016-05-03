@@ -25,6 +25,8 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | GITTER Discussion on Base Graph  | --------- |
 | Read the documentation of Base graph class  | --------- |
+| Setting up the development environment | --------- |
+| Add a link to the codes described in the videos  | --------- |
 | C++ pgTAP tests on changing the condition on the number of dimensions in array_input.c  | --------- |
 | C++ Asserting preconditions and postconditions of contraction | --------- |
 | C++ Move the documentation of identifiers class to the class definition | --------- |
