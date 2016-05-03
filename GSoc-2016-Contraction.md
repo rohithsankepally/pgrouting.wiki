@@ -207,6 +207,8 @@ tools/cpplint.py src/contraction/src/contractGraph.c
    - add funnyDijkstra to the repo while we work
    - but after all movements are finish you delete it from the repo
 
+# Links
+  - Code samples of the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) 
 
 # References
  - CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
