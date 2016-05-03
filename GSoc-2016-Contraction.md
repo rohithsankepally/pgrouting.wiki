@@ -12,7 +12,7 @@ Welcome to the pgrouting wiki for contraction!
 
  - [Plans](#plans)
    * [April-24](#april-24)
- - [Links](#Links)
+ - [Reports](#reports)
  - [References](#references)
 
 
@@ -207,7 +207,7 @@ tools/cpplint.py src/contraction/src/contractGraph.c
    - add funnyDijkstra to the repo while we work
    - but after all movements are finish you delete it from the repo
 
-# Links
+# Reports
   - Code samples of the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) 
 
 # References
