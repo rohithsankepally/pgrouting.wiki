@@ -18,21 +18,25 @@ Welcome to the pgrouting wiki for contraction!
 
 #Plans
 ##April-24
-* Plan date: April-24
+* Plan date: May-7
 * overall STATUS: PENDING
 * Completed Date:
 
 |TODO | status
 | -------------------------------------- | --------- |
 | GITTER Discussion on Base Graph  | --------- |
+| Working on Issue #555  | --------- |
+
+##April-24
+* Plan date: April-24
+* overall STATUS: COMPLETED
+* Completed Date: May-6
+
+|TODO | status
+| -------------------------------------- | --------- |
 | Read the documentation of Base graph class  | DONE |
 | Setting up the development environment | DONE |
-| Add a link to the codes described in the videos  | DONE |
-| C++ pgTAP tests on changing the condition on the number of dimensions in array_input.c  | --------- |
-| C++ Asserting preconditions and postconditions of contraction | --------- |
-| C++ Move the documentation of identifiers class to the class definition | --------- |
-| C++ Figure out how to check that T of a template < typedef T>  be of the allowed types | --------- |
-| C++ Update documentation for release 2.2 add the cost values of the new edges | --------- |
+| Add links to the codes described in the videos  | DONE |
 
 
 # PLAN march-29 overall STATUS: COMPLETED  Completed Date: April 23,2016
