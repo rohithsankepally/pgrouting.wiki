@@ -27,6 +27,7 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | GITTER Discussion on Base Graph  | --------- |
 | Working on Issue #555  | --------- |
+| Lesson, how to propagate the changes in main repo to you fork's branch  | --------- |
 
 ##April-24
 * Plan date: April-24
