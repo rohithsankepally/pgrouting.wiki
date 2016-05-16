@@ -32,8 +32,8 @@ Welcome to the pgrouting wiki for contraction!
 
 ## STEPS
 - Experiment with the base graph:
-    * Create a new branch named ch/newclasses
-    * Make new vertex and edge classe
+    * Create a new branch named ch/newclasses.
+    * Make new vertex and edge class.
     * Pass them as templates to the base graph class and see how it works.
 
 ##May-7
