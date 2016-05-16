@@ -26,6 +26,15 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
+| Read and understand the changes done to the base graph class  | --------- |
+| Read and understand the new classes implemented namely xy_vertex, xy_edge  | --------- |
+| Experiment with the base graph and see how it works | --------- |
+
+## STEPS
+- Experiment with the base graph:
+    * Create a new branch named ch/newclasses
+    * Make new vertex and edge classe
+    * Pass them as templates to the base graph class and see how it works.
 
 ##May-7
 * Plan date: May-7
