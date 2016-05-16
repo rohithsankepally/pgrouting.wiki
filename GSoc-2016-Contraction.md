@@ -13,21 +13,31 @@ Welcome to the pgrouting wiki for contraction!
  - [Plans](#plans)
    * [April-24](#april-24)
    * [May-7](#may-7)
+   * [May-17](#may-17)
  - [Reports](#reports)
  - [References](#references)
 
 
 #Plans
+##May-17
+* Plan date: May-17
+* overall STATUS: PENDING
+* Completed Date: 
+
+|TODO | status
+| -------------------------------------- | --------- |
+
 ##May-7
 * Plan date: May-7
-* overall STATUS: PENDING
-* Completed Date:
+* overall STATUS: COMPLETED
+* Completed Date: May-16
 
 |TODO | status
 | -------------------------------------- | --------- |
 | Lesson, how to propagate the changes in main repo to you fork's branch  | DONE |
-| GITTER Discussion on Base Graph  | --------- |
-| Working on Issue #555  | --------- |
+| Learn how to use "git stash" command  | DONE |
+| GITTER Discussion on Base Graph  | DONE |
+| Working on Issue #555  | TRANSFERRED BY REQUEST TO OTHER DEVELOPER (@cvvergara) |
 
 ##April-24
 * Plan date: April-24
