@@ -20,7 +20,7 @@ Welcome to the pgrouting wiki for contraction!
 
 #Plans
 ##May-17
-* Plan date: May-17
+* Plan date: 17/05/2016
 * overall STATUS: PENDING
 * Completed Date: 
 
@@ -37,9 +37,9 @@ Welcome to the pgrouting wiki for contraction!
     * Pass them as templates to the base graph class and see how it works.
 
 ##May-7
-* Plan date: May-7
+* Plan date: 07/05/2016
 * overall STATUS: COMPLETED
-* Completed Date: May-16
+* Completed Date: 16/05/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -49,9 +49,9 @@ Welcome to the pgrouting wiki for contraction!
 | Working on Issue #555  | TRANSFERRED BY REQUEST TO OTHER DEVELOPER (@cvvergara) |
 
 ##April-24
-* Plan date: April-24
+* Plan date: 24/04/2016
 * overall STATUS: COMPLETED
-* Completed Date: May-6
+* Completed Date: 06/05/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -61,9 +61,9 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ##March-29
-* Plan date: March-29 
+* Plan date: 29/03/2016 
 * overall STATUS: COMPLETED
-* Completed Date: April 23,2016
+* Completed Date: 23/04/2016
 
 ## TODO
 
@@ -117,8 +117,9 @@ id,removed_vertices = {}
 }
 
 ##March-3
+* Plan Date: 03/03/2016
 * overall STATUS: COMPLETED
-* Completed Date: March-29
+* Completed Date: 29/03/2016
 
 ## TODO
 
