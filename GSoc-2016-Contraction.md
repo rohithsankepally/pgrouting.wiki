@@ -1,12 +1,11 @@
 Welcome to the pgrouting wiki for contraction!
-##VICKY's TODO
 
-(this must remain on top of the file)
-
-|TODO | status
-| -------------------------------------- | --------- |
-| convert baseGraph to be  template | ON PRGRESS |
-| Review the array_input.c file | --------- |
+##Biography
+* Name: Rohith Reddy
+* Country: India
+* School: International Institute Of Information Technology, Hyderabad
+* Degree: B.Tech in CSE and MS by Research in CSE
+* Email: rohithreddy2219@gmail.com
 
 #Table of Contents
  - [Plans](#plans)
