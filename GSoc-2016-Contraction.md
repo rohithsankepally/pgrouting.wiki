@@ -11,6 +11,7 @@ Welcome to the pgrouting wiki for contraction!
 #Table of Contents
  - [Plans](#plans)
  - [Status Reports](#status-reports)
+ - [Related Work](#related-work)
  - [References](#references)
 
 
@@ -258,7 +259,7 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 | but after all movements are finish you delete it from the repo | DONE |
 
 
-# Reports
+# Related Work
   - I studied the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) and also implemented some of the algorithms explained in the video with the help of code samples in a [repository](https://github.com/sankepallyrohithreddy/StlAlgorithms)  
 
 # References
