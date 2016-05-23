@@ -154,10 +154,10 @@ id,removed_vertices = {}
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Test contraction on sample data(graph #1,graph #2,graph #3,graph #4),starting from different points and verify the results | --------- |
-| Make the call on directed graph | --------- |
-| Make both calls at the same time | --------- |
-| Check the style: pgr_contract.hpp | --------- |
+| Test contraction on sample data(graph #1,graph #2,graph #3,graph #4),starting from different points and verify the results | DEFERRED |
+| Make the call on directed graph | DEFERRED |
+| Make both calls at the same time | DEFERRED |
+| Check the style: pgr_contract.hpp | DEFERRED |
 | Wrapping the functions into pgr_contract class | DONE |
 | Add a new class which serves as a baseGraph for contraction | DONE |
 
@@ -176,8 +176,9 @@ id,removed_vertices = {}
     * Do the same with the four graphs(graph #1,graph #2,graph #3,graph #4) of the sample data and verify the     same
 
 ##Feb-4
-overall STATUS:COMPLETED
-Completed Date:09/02/2016
+* Plan Date: 04/02/2016
+* overall STATUS: COMPLETED
+* Completed Date: 09/02/2016
 
 ## TODO
 
@@ -216,10 +217,10 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 
 
 
-
-
-
-# TODO COMPLETED feb-2
+##Feb-2
+* Plan Date: 02/02/2016
+* overall STATUS: COMPLETED
+* Completed Date: 03/02/2016
 |TODO | status
 | -------------------------------------- | --------- |
 | revcost to reverse_cost                | DONE |
@@ -229,18 +230,15 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 | Convert integer to int64_t where applicable | DONE |
 | Typecheck for innersql of contraction query | DONE |
 | Return ostringstream to the contraction driver | DONE |
-| -------------------------------------- | --------- |
+| git commit -a -m 'saving before generating template'| DONE |
+| edit create.sh | DONE |
+| generate files | DONE |
+| git stash     <--- that will revert the edition on funnyDijkstra | DONE |
+| generate files | DONE |
+| putting the correct names and putting them in the contraction directory | DONE |
+| add funnyDijkstra to the repo while we work | DONE |
+| but after all movements are finish you delete it from the repo | DONE |
 
-
-# plan COMPLETED feb-2:
- - git commit -a -m 'saving before generating template'
- - edit create.sh
- - generate files
- - git stash     <--- that will revert the edition on funnyDijkstra
- - after that we work on the files, 
-   - like putting the correct names and putting them in the contraction directory
-   - add funnyDijkstra to the repo while we work
-   - but after all movements are finish you delete it from the repo
 
 # Reports
   - I studied the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) and also implemented some of the algorithms explained in the video with the help of code samples in a [repository](https://github.com/sankepallyrohithreddy/StlAlgorithms)  
