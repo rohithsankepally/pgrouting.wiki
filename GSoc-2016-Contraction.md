@@ -10,7 +10,7 @@ Welcome to the pgrouting wiki for contraction!
 
 #Table of Contents
  - [Plans](#plans)
- - [Status Reports](#reports)
+ - [Status Reports](#status-reports)
  - [References](#references)
 
 
