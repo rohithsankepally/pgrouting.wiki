@@ -60,7 +60,10 @@ Welcome to the pgrouting wiki for contraction!
 | Add links to the codes described in the videos  | DONE |
 
 
-# PLAN march-29 overall STATUS: COMPLETED  Completed Date: April 23,2016
+##March-29
+* Plan date: March-29 
+* overall STATUS: COMPLETED
+* Completed Date: April 23,2016
 
 ## TODO
 
@@ -113,7 +116,9 @@ Edge_c {
 id,removed_vertices = {}
 }
 
-# PLAN march-3 overall STATUS: COMPLETED   Completed Date: march-29
+##March-3
+* overall STATUS: COMPLETED
+* Completed Date: March-29
 
 ## TODO
 
@@ -140,7 +145,9 @@ id,removed_vertices = {}
     * debugVertex = v1.removedVertices;
     * assert(v2.hasAllRemovedVerticesof(debugVertex));
 
-# PLAN feb-9 overall STATUS:__________   Completed Date:
+##Feb-9
+* overall STATUS:__________ 
+* Completed Date:
 
 ## TODO
 
@@ -167,7 +174,9 @@ id,removed_vertices = {}
     * do it by hand and verify it with the output of the algorithm.
     * Do the same with the four graphs(graph #1,graph #2,graph #3,graph #4) of the sample data and verify the     same
 
-# PLAN feb-4 overall STATUS:COMPLETED  Completed Date:09/02/2016
+##Feb-4
+overall STATUS:COMPLETED
+Completed Date:09/02/2016
 
 ## TODO
 
