@@ -17,24 +17,24 @@ Welcome to the pgrouting wiki for contraction!
 * Degree: B.Tech in CSE and MS by Research in CSE
 * Email: ​rohithreddy2219@gmail.com
 
-#Plans
-##Before Community Bonding
+##Plans
+###Before Community Bonding
    * [Feb-2](#feb-2)
    * [Feb-4](#feb-4)
    * [Feb-9](#feb-9)  
    * [March-3](#march-3)
    * [March-29](#march-29)
 
-##Community Bonding
+###Community Bonding
    * [April-24](#april-24)
    * [May-7](#may-7)
    * [May-17](#may-17)
 
-##Period-1 
+###Period-1 
 
-##Period-2
+###Period-2
 
-#Status Reports
+##Status Reports
 
 
 ###May-17
