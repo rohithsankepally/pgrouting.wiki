@@ -39,6 +39,15 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Status Reports
 
+##Related Work
+  - I studied the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) and also implemented some of the algorithms explained in the video with the help of code samples in a [repository](https://github.com/sankepallyrohithreddy/StlAlgorithms)  
+
+##References
+ - CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
+ - Bjarne Stroustrup - The Essence of C++ https://www.youtube.com/watch?v=86xWVb4XIyE
+ - Bjarne Stroustrup - C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
+ - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
+
 ##Detailed Plans
 
 ###May-17
@@ -264,12 +273,3 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 | add funnyDijkstra to the repo while we work | DONE |
 | but after all movements are finish you delete it from the repo | DONE |
 
-
-##Related Work
-  - I studied the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) and also implemented some of the algorithms explained in the video with the help of code samples in a [repository](https://github.com/sankepallyrohithreddy/StlAlgorithms)  
-
-##References
- - CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
- - Bjarne Stroustrup - The Essence of C++ https://www.youtube.com/watch?v=86xWVb4XIyE
- - Bjarne Stroustrup - C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
- - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
