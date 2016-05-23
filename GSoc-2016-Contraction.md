@@ -11,6 +11,14 @@ Welcome to the pgrouting wiki for contraction!
 #Table of Contents
 ##Before Community Bonding
  - [Plans](#plans)
+   * [March-29](#march-29)
+   * [March-3](#march-3)
+   * [Feb-9](#feb-9)
+   * [Feb-4](#feb-4)
+   * [Feb-2](#feb-2)
+
+##Community Bonding
+ - [Plans](#plans)
    * [April-24](#april-24)
    * [May-7](#may-7)
    * [May-17](#may-17)
