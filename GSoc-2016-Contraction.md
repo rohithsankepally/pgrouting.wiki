@@ -31,7 +31,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Period-2
 
-##May-17
+###May-17
 * Plan date: 17/05/2016
 * overall STATUS: PENDING
 * Completed Date: 
@@ -42,13 +42,13 @@ Welcome to the pgrouting wiki for contraction!
 | Read and understand the new classes implemented namely xy_vertex, xy_edge  | --------- |
 | Experiment with the base graph and see how it works | --------- |
 
-## STEPS
+### STEPS
 - Experiment with the base graph:
     * Create a new branch named ch/newclasses.
     * Make new vertex and edge class.
     * Pass them as templates to the base graph class and see how it works.
 
-##May-7
+###May-7
 * Plan date: 07/05/2016
 * overall STATUS: COMPLETED
 * Completed Date: 16/05/2016
@@ -60,7 +60,7 @@ Welcome to the pgrouting wiki for contraction!
 | GITTER Discussion on Base Graph  | DONE |
 | Working on Issue #555  | TRANSFERRED BY REQUEST TO OTHER DEVELOPER (@cvvergara) |
 
-##April-24
+###April-24
 * Plan date: 24/04/2016
 * overall STATUS: COMPLETED
 * Completed Date: 06/05/2016
@@ -72,7 +72,7 @@ Welcome to the pgrouting wiki for contraction!
 | Add links to the codes described in the videos  | DONE |
 
 
-##March-29
+###March-29
 * Plan date: 29/03/2016 
 * overall STATUS: COMPLETED
 * Completed Date: 23/04/2016
@@ -128,12 +128,12 @@ Edge_c {
 id,removed_vertices = {}
 }
 
-##March-3
+###March-3
 * Plan Date: 03/03/2016
 * overall STATUS: COMPLETED
 * Completed Date: 29/03/2016
 
-## TODO
+###TODO
 
 |TODO | status
 | -------------------------------------- | --------- | 
@@ -144,7 +144,7 @@ id,removed_vertices = {}
 | C++ Surround  the functions used for linear contraction with #if 0  #endif  | DONE |
 | C++ Implement "<<" operator for the base graph  | DONE |
 
-## STEPS
+###STEPS
   contract(v1,v2): v2 is being contracted to v1
 
 - Preconditions of contraction:
@@ -158,11 +158,11 @@ id,removed_vertices = {}
     * debugVertex = v1.removedVertices;
     * assert(v2.hasAllRemovedVerticesof(debugVertex));
 
-##Feb-9
+###Feb-9
 * overall STATUS:__________ 
 * Completed Date:
 
-## TODO
+###TODO
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -174,7 +174,7 @@ id,removed_vertices = {}
 | Add a new class which serves as a baseGraph for contraction | DONE |
 
 
-## STEPS
+###STEPS
 
 - Add a new class which serves as a baseGraph for contraction:
     * make a fresh copy of baseGraph into pgr_contractionGraph.hpp.
@@ -187,12 +187,12 @@ id,removed_vertices = {}
     * do it by hand and verify it with the output of the algorithm.
     * Do the same with the four graphs(graph #1,graph #2,graph #3,graph #4) of the sample data and verify the     same
 
-##Feb-4
+###Feb-4
 * Plan Date: 04/02/2016
 * overall STATUS: COMPLETED
 * Completed Date: 09/02/2016
 
-## TODO
+###TODO
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -206,7 +206,7 @@ id,removed_vertices = {}
 | Check the style: contractGraph_driver.cpp | DONE |
 | https://github.com/pgRouting/pgrouting/pull/483/files | DONE |
 
-## STEPS
+###STEPS
 
  - Cleanup includes
     * delete unused includes in contractGraph_driver.cpp
@@ -229,12 +229,12 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 
 
 
-##Feb-2
+###Feb-2
 * Plan Date: 02/02/2016
 * overall STATUS: COMPLETED
 * Completed Date: 03/02/2016
 
-## TODO
+###TODO
 
 |TODO | status
 | -------------------------------------- | --------- |
