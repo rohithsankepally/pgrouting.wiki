@@ -9,7 +9,7 @@ Welcome to the pgrouting wiki for contraction!
 | Review the array_input.c file | --------- |
 
 #Table of Contents
- - Plans(#plans)
+ - [Plans](#plans)
  - [Reports](#reports)
  - [References](#references)
 
