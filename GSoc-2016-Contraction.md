@@ -10,7 +10,7 @@ Welcome to the pgrouting wiki for contraction!
 
 #Table of Contents
  - [Plans](#plans)
- - [Reports](#reports)
+ - [Weekly Reports](#reports)
  - [References](#references)
 
 
@@ -30,6 +30,9 @@ Welcome to the pgrouting wiki for contraction!
 ##Period-1 
 
 ##Period-2
+
+#Weekly Reports
+
 
 ###May-17
 * Plan date: 17/05/2016
