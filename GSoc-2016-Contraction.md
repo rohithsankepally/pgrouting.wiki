@@ -39,6 +39,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Status Reports
 
+##Detailed Plans
 
 ###May-17
 * Plan date: 17/05/2016
