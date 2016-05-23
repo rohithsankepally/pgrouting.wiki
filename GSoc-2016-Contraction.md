@@ -8,8 +8,8 @@ Welcome to the pgrouting wiki for contraction!
 | convert baseGraph to be  template | ON PRGRESS |
 | Review the array_input.c file | --------- |
 
-##Table of Contents
-
+#Table of Contents
+##Before Community Bonding
  - [Plans](#plans)
    * [April-24](#april-24)
    * [May-7](#may-7)
