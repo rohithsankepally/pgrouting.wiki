@@ -59,9 +59,9 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Read and understand the changes done to the base graph class  | --------- |
-| Read and understand the new classes implemented namely xy_vertex, xy_edge  | --------- |
 | Experiment with the base graph and see how it works | --------- |
+| Read and understand the changes done to the base graph class  | DONE |
+| Read and understand the new classes implemented namely xy_vertex, xy_edge  | DONE |
 
 ### STEPS
 - Experiment with the base graph:
