@@ -221,6 +221,9 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 * Plan Date: 02/02/2016
 * overall STATUS: COMPLETED
 * Completed Date: 03/02/2016
+
+## TODO
+
 |TODO | status
 | -------------------------------------- | --------- |
 | revcost to reverse_cost                | DONE |
