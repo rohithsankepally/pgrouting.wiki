@@ -10,7 +10,7 @@ Welcome to the pgrouting wiki for contraction!
 
 #Table of Contents
  - [Plans](#plans)
- - [Weekly Reports](#reports)
+ - [Status Reports](#reports)
  - [References](#references)
 
 
@@ -31,7 +31,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Period-2
 
-#Weekly Reports
+#Status Reports
 
 
 ###May-17
