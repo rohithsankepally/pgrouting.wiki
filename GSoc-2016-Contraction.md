@@ -10,6 +10,13 @@ Welcome to the pgrouting wiki for contraction!
  - [References](#references)
 
 
+##Biography
+* Name:​ Rohith Reddy
+* Country: ​India
+* School: International Institute Of Information Technology, Hyderabad
+* Degree: B.Tech in CSE and MS by Research in CSE
+* Email: ​rohithreddy2219@gmail.com
+
 #Plans
 ##Before Community Bonding
    * [Feb-2](#feb-2)
