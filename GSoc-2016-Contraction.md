@@ -9,6 +9,11 @@ Welcome to the pgrouting wiki for contraction!
 | Review the array_input.c file | --------- |
 
 #Table of Contents
+ - Plans(#plans)
+ - [Reports](#reports)
+ - [References](#references)
+
+
 #Plans
 ##Before Community Bonding
    * [March-29](#march-29)
@@ -21,12 +26,9 @@ Welcome to the pgrouting wiki for contraction!
    * [April-24](#april-24)
    * [May-7](#may-7)
    * [May-17](#may-17)
- 
- - [Reports](#reports)
- - [References](#references)
+##Period-1 
+##Period-2
 
-
-#Plans
 ##May-17
 * Plan date: 17/05/2016
 * overall STATUS: PENDING
