@@ -9,8 +9,8 @@ Welcome to the pgrouting wiki for contraction!
 | Review the array_input.c file | --------- |
 
 #Table of Contents
+#Plans
 ##Before Community Bonding
- - [Plans](#plans)
    * [March-29](#march-29)
    * [March-3](#march-3)
    * [Feb-9](#feb-9)
@@ -18,10 +18,10 @@ Welcome to the pgrouting wiki for contraction!
    * [Feb-2](#feb-2)
 
 ##Community Bonding
- - [Plans](#plans)
    * [April-24](#april-24)
    * [May-7](#may-7)
    * [May-17](#may-17)
+ 
  - [Reports](#reports)
  - [References](#references)
 
