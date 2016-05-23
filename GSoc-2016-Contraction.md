@@ -55,11 +55,11 @@ Welcome to the pgrouting wiki for contraction!
 ###May-17
 * Plan date: 17/05/2016
 * overall STATUS: PENDING
-* Completed Date: 
+* Completed Date: 23/05/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Experiment with the base graph and see how it works | --------- |
+| Experiment with the base graph and see how it works | DONE |
 | Read and understand the changes done to the base graph class  | DONE |
 | Read and understand the new classes implemented namely xy_vertex, xy_edge  | DONE |
 
