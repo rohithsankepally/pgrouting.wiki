@@ -54,7 +54,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ###May-17
 * Plan date: 17/05/2016
-* overall STATUS: PENDING
+* overall STATUS: COMPLETED
 * Completed Date: 23/05/2016
 
 |TODO | status
