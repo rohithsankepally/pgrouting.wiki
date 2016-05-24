@@ -36,7 +36,7 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ###Period-1 
-
+   * [May-24](#may-24)
 ###Period-2
 
 ##Status Reports
@@ -51,6 +51,17 @@ Welcome to the pgrouting wiki for contraction!
  - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
 
 ##Detailed Plans
+
+###May-24
+* Plan date: 24/05/2016
+* overall STATUS: PENDING
+* Completed Date:
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Design Vertex Class | --------- |
+| Design Edge Class | --------- |
+| Read about different ways of storage in postgresql | --------- |
 
 ###May-17
 * Plan date: 17/05/2016
@@ -274,4 +285,3 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 | putting the correct names and putting them in the contraction directory | DONE |
 | add funnyDijkstra to the repo while we work | DONE |
 | but after all movements are finish you delete it from the repo | DONE |
-
