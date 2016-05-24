@@ -37,6 +37,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ###Period-1 
    * [May-24](#may-24)
+
 ###Period-2
 
 ##Status Reports
@@ -109,8 +110,6 @@ Welcome to the pgrouting wiki for contraction!
 * overall STATUS: COMPLETED
 * Completed Date: 23/04/2016
 
-## TODO
-
 |TODO | status
 | -------------------------------------- | --------- |
 | C++ Add a function that returns the set of adjacent vertices | DONE |
@@ -165,8 +164,6 @@ id,removed_vertices = {}
 * overall STATUS: COMPLETED
 * Completed Date: 29/03/2016
 
-###TODO
-
 |TODO | status
 | -------------------------------------- | --------- | 
 | C++ Addition of "removed" flag to the Vertex_c class to assess its logical removal | DONE |
@@ -193,8 +190,6 @@ id,removed_vertices = {}
 ###Feb-9
 * overall STATUS:__________ 
 * Completed Date:
-
-###TODO
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -223,8 +218,6 @@ id,removed_vertices = {}
 * Plan Date: 04/02/2016
 * overall STATUS: COMPLETED
 * Completed Date: 09/02/2016
-
-###TODO
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -265,8 +258,6 @@ tools/cpplint.py src/contraction/src/contractGraph.c
 * Plan Date: 02/02/2016
 * overall STATUS: COMPLETED
 * Completed Date: 03/02/2016
-
-###TODO
 
 |TODO | status
 | -------------------------------------- | --------- |
