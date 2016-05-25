@@ -62,6 +62,15 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Design Vertex Class | --------- |
 | Design Edge Class | --------- |
+| Move Identifiers class into the common directory | --------- |
+| Change the name of the class Vertex_c,Edge_c to Vertex,Edge respectively | --------- |
+| Remove the "m_deleted" from vertex class | --------- |
+| Remove the "contraction_type" from the vertex class | --------- |
+| Remove the "recover" function from the vertex class | --------- |
+| Add default constructor to the vertex class | --------- |
+| Use "Identifiers<int64_t> contracted_vertices" instead of "Removed_vertices removed_vertices"| --------- |
+| Make use of the boost graph ids for the Identifiers class | --------- |
+| Make unit tests for the proper functioning of the Identifiers class | --------- |
 | Write code in an sql file for the output of contraction in the convenience folder | DONE |
 | Make a new branch from the gsoc-ch branch | DONE |
 | Read about different ways of storage in postgresql | DONE |
