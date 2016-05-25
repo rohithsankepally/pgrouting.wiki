@@ -62,8 +62,8 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Design Vertex Class | --------- |
 | Design Edge Class | --------- |
-| Make a new branch from the gsoc-ch branch | --------- |
 | Write code in an sql file for the output of contraction in the convenience folder | --------- |
+| Make a new branch from the gsoc-ch branch | DONE |
 | Read about different ways of storage in postgresql | DONE |
 
 ###May-17
