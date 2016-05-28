@@ -10,10 +10,13 @@
 * Designed the vertex structure for contraction.
 * Designed the edge structure for contraction.
 * Designed a structure for performing set operations which is used for contraction.
+* Implemented a pl/pgsql function to return results of contraction query.
 
 ##What will I be working on next week?
 * Design a generic template model for contraction, which supports the addition of new
   contraction techniques.
 
 ##Did I meet with any stumbling blocks?
+* I had a problem in writing functions for the vertex class which had to be passed to the base graph as a template. My mentor Vicky Vergara helped me to solve it.
+* At the moment I’m not blocked.
    
