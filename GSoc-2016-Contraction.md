@@ -71,7 +71,6 @@ Welcome to the pgrouting wiki for contraction!
 | Remove the "contraction_type" from the vertex class | DONE |
 | Remove the "recover" function from the vertex class | DONE |
 | Use "Identifiers<int64_t> contracted_vertices" instead of "Removed_vertices removed_vertices"| DONE |
-
 | Write code in an sql file for the output of contraction in the convenience folder | DONE |
 | Make a new branch from the gsoc-ch branch | DONE |
 | Read about different ways of storage in postgresql | DONE |
