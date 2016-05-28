@@ -9,7 +9,8 @@
 * Identified a bug in the base graph class implementation.
 * Designed the vertex structure for contraction.
 * Designed the edge structure for contraction.
-* Designed a structure for performing set operations which is used for contraction.
+* Designed a structure for performing set operations(Identifers class) which is used for contraction.
+* Wrote unit tests for the Identifiers class .
 * Implemented a pl/pgsql function to return results of contraction query.
 
 ##What will I be working on next week?
