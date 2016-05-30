@@ -64,7 +64,7 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Design Vertex Class | --------- |
 | Design Edge Class | --------- |
-| Make unit tests for the proper functioning of the Vertex class | --------- |
+| Make unit tests for the proper functioning of the Vertex class | DONE |
 
 
 ###May-24
