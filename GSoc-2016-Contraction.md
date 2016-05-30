@@ -64,7 +64,11 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Design Vertex Class | --------- |
 | Design Edge Class | --------- |
+| Implemented add_contracted_vertices() function in the Vertex class | DONE |
 | Make unit tests for the proper functioning of the Vertex class | DONE |
+| Add the edge class under the contraction namespace | DONE |
+| Implemented add_contracted_vertices() function in the Edge class | DONE |
+| Make unit tests for the proper functioning of the Edge class | DONE |
 
 
 ###May-24
