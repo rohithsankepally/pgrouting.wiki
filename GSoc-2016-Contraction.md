@@ -37,6 +37,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ###Period-1 
    * [May-24](#may-24)
+   * [May-30](#may-30)
 
 ###Period-2
 
@@ -54,8 +55,8 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Detailed Plans
 
-###May-24
-* Plan date: 24/05/2016
+###May-30
+* Plan date: 30/05/2016
 * overall STATUS: PENDING
 * Completed Date:
 
@@ -63,9 +64,19 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Design Vertex Class | --------- |
 | Design Edge Class | --------- |
-| Make use of the boost graph ids for the Identifiers class | --------- |
-| Make unit tests for the proper functioning of the Identifiers class | --------- |
-| Add default constructor to the vertex class | --------- |
+| Make unit tests for the proper functioning of the Vertex class | --------- |
+
+
+###May-24
+* Plan date: 24/05/2016
+* overall STATUS: COMPLETED
+* Completed Date: 30/05/2016
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Make use of the boost graph ids for the Identifiers class | DONE |
+| Make unit tests for the proper functioning of the Identifiers class | DONE |
+| Add default constructor to the vertex class | DONE |
 | Move Identifiers class into the common directory | DONE |
 | Change the name of the class Vertex_c to Vertex | DONE |
 | Remove the "m_deleted" from vertex class | DONE |
