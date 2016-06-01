@@ -62,8 +62,14 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Design Vertex Class | --------- |
-| Design Edge Class | --------- |
+
+| Check max_cycles condition in the c code | --------- |
+| Check valid contraction condition in the c code | --------- |
+| Implement a contraction graph class which inherits the base graph class| --------- |
+| Implement a class for dead-end contraction | --------- |
+| Make unit tests for dead end contraction | --------- |
+| Design Vertex Class | DONE |
+| Design Edge Class | DONE |
 | Implemented add_contracted_vertices() function in the Vertex class | DONE |
 | Make unit tests for the proper functioning of the Vertex class | DONE |
 | Add the edge class under the contraction namespace | DONE |
