@@ -62,7 +62,6 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-
 | Check max_cycles condition in the c code | --------- |
 | Check valid contraction condition in the c code | --------- |
 | Implement a contraction graph class which inherits the base graph class| --------- |
