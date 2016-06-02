@@ -64,7 +64,7 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Check max_cycles condition in the c code | --------- |
 | Check valid contraction condition in the c code | --------- |
-| Implement a contraction graph class which inherits the base graph class| --------- |
+| Implement a contraction graph class which inherits the base graph class| DONE |
 | Implement a class for dead-end contraction | --------- |
 | Make unit tests for dead end contraction | --------- |
 | Design Vertex Class | DONE |
