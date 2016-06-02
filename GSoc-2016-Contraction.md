@@ -62,11 +62,11 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Check max_cycles condition in the c code | --------- |
 | Check valid contraction condition in the c code | --------- |
-| Implement a contraction graph class which inherits the base graph class| DONE |
 | Implement a class for dead-end contraction | --------- |
 | Make unit tests for dead end contraction | --------- |
+| Check max_cycles condition in the c code | DONE |
+| Implement a contraction graph class which inherits the base graph class| DONE |
 | Design Vertex Class | DONE |
 | Design Edge Class | DONE |
 | Implemented add_contracted_vertices() function in the Vertex class | DONE |
