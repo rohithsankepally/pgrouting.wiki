@@ -65,6 +65,7 @@ Welcome to the pgrouting wiki for contraction!
 | Check valid contraction condition in the c code | --------- |
 | Make unit tests for dead end contraction | --------- |
 | Add documentation to the identifiers class| --------- |
+| Return the values of the function as that of fake contraction| --------- |
 | Add constructor to the identifiers class| DONE |
 | Convert forbidden_vertices array to a cpp container in the driver | DONE |
 | Implement a class for dead-end contraction | DONE |
