@@ -64,6 +64,9 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Check valid contraction condition in the c code | --------- |
 | Make unit tests for dead end contraction | --------- |
+| Add documentation to the identifiers class| --------- |
+| Add constructor to the identifiers class| --------- |
+| Convert forbidden_vertices array to a cpp container in the driver | --------- |
 | Implement a class for dead-end contraction | DONE |
 | Check max_cycles condition in the c code | DONE |
 | Implement a contraction graph class which inherits the base graph class| DONE |
