@@ -7,7 +7,7 @@
 * Implemented a contraction graph class which inherits the base graph class.
  - Added functions and attributes to this class which are used in contraction.
  - This class represents the contracted graph.
-* Formulated the inputs to the contraction query.
+* Formulated the inputs and outputs of the contraction query.
 * Implemented functions which validate the inputs and notify the user about the invalid inputs.
 * Added more functionality to the Identifiers class
   - Implemented iterators.
