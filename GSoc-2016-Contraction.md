@@ -43,6 +43,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Status Reports
   * [Weekly Report-1](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R1)
+  * [Weekly Report-2](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R2)
 
 ##Related Work
   - I studied the algorithms explained in the [video](https://www.youtube.com/watch?v=eidEEmGLQcU) and also implemented some of the algorithms explained in the video with the help of code samples in a [repository](https://github.com/sankepallyrohithreddy/StlAlgorithms)  
