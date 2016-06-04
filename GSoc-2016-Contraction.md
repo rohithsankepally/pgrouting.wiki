@@ -36,6 +36,7 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ###Period-1 
+   * [June-06](#june-06)
    * [May-30](#may-30)
    * [May-24](#may-24)
 
@@ -56,8 +57,8 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Detailed Plans
 
-###May-30
-* Plan date: 30/05/2016
+###June-06
+* Plan date: 06/06/2016
 * overall STATUS: PENDING
 * Completed Date:
 
@@ -65,6 +66,15 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Check valid contraction condition in the c code | --------- |
 | Add documentation to the identifiers class| --------- |
+
+
+###May-30
+* Plan date: 30/05/2016
+* overall STATUS: COMPLETED
+* Completed Date: 05/06/2016
+
+|TODO | status
+| -------------------------------------- | --------- |
 | Return the values of the function as that of fake contraction| DONE |
 | Make unit tests for dead end contraction | DONE |
 | Add constructor to the identifiers class| DONE |
