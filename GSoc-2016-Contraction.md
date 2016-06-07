@@ -66,10 +66,10 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Check valid contraction condition in the c code | --------- |
 | Add documentation to the identifiers class| --------- |
-| Implement a new function pgr_get_bigIntArray_allowEmpty() which can read an empty array | --------- |
-| Write unit tests for the above function | --------- |
 | Update the result file of the test sql files so that all tests pass | --------- |
 | Add a unit test for dead end contraction with 3 nodes and 3 edges | --------- |
+| Implement a new function pgr_get_bigIntArray_allowEmpty() which can read an empty array | DONE |
+| Write unit tests for the above function |DONE |
 | Meeting with my mentor on 06/06/2016 | DONE |
 
 
