@@ -66,6 +66,11 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Check valid contraction condition in the c code | --------- |
 | Add documentation to the identifiers class| --------- |
+| Make unit tests for the proper functioning of the linear contraction | --------- |
+| Add constructor to the ch_edge class| DONE |
+| Implement a class for linear contraction | DONE |
+| Added a structure for storing added edges in contraction graph | DONE |
+| Add functions to fetch added edges into the driver | DONE |
 | Update the result file of the test sql files so that all tests pass | DONE |
 | Add a unit test for dead end contraction with 4 nodes and 4 edges | DONE |
 | Implement a new function pgr_get_bigIntArray_allowEmpty() which can read an empty array | DONE |
