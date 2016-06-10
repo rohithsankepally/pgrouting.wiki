@@ -66,6 +66,7 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Check valid contraction condition in the c code | --------- |
 | Add documentation to the identifiers class| --------- |
+| Add a test for dead end contraction followed by linear contraction | DONE |
 | Make unit tests for the proper functioning of the linear contraction | DONE |
 | Add constructor to the ch_edge class| DONE |
 | Implement a class for linear contraction | DONE |
