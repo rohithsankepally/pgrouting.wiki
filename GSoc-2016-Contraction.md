@@ -75,6 +75,7 @@ Welcome to the pgrouting wiki for contraction!
 | Write tests for dead end contraction on OSM data| --------- |
 | Write tests for linear contraction on OSM data| --------- |
 | Write tests for combination of dead end and linear contraction on OSM data| --------- |
+| Meeting with my mentor on 14/06/2016 | DONE |
 | Cleaning up unwanted files and directories| DONE |
 
 
