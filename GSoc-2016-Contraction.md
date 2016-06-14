@@ -80,8 +80,8 @@ Welcome to the pgrouting wiki for contraction!
 
 ###June-06
 * Plan date: 06/06/2016
-* overall STATUS: PENDING
-* Completed Date:
+* overall STATUS: COMPLETED
+* Completed Date: 12/06/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
