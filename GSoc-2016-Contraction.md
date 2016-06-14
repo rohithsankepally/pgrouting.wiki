@@ -85,7 +85,6 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Add documentation to the identifiers class| --------- |
 | Check valid contraction condition in the c code | DONE |
 | Add a test for dead end contraction followed by linear contraction | DONE |
 | Make unit tests for the proper functioning of the linear contraction | DONE |
