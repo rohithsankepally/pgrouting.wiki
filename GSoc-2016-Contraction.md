@@ -36,6 +36,7 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ###Period-1 
+   * [June-14](#june-14)
    * [June-06](#june-06)
    * [May-30](#may-30)
    * [May-24](#may-24)
@@ -56,6 +57,16 @@ Welcome to the pgrouting wiki for contraction!
  - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
 
 ##Detailed Plans
+
+###June-14
+* Plan date: 14/06/2016
+* overall STATUS: PENDING
+* Completed Date:
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Add documentation to the identifiers class| --------- |
+| Cleaning up unwanted files and directories| --------- |
 
 ###June-06
 * Plan date: 06/06/2016
