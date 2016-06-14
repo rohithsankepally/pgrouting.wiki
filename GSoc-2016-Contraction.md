@@ -68,13 +68,13 @@ Welcome to the pgrouting wiki for contraction!
 | Add documentation to the identifiers class| --------- |
 | Give different ids to each of the added edge during linear contraction | --------- |
 | Read a [paper](http://www.classes.cec.wustl.edu/~cse341/web/handouts/lecture14.pdf) on graph contraction|
-| Cleaning up unwanted files and directories| --------- |
 | Add only those edges and vertices that are changed to the contraction output | --------- |
 | Add source and target columns to the contraction output | --------- |
 | Write tests for combination of dead end and linear contraction on a square like graph| --------- |
 | Write tests for dead end contraction on OSM data| --------- |
 | Write tests for linear contraction on OSM data| --------- |
 | Write tests for combination of dead end and linear contraction on OSM data| --------- |
+| Cleaning up unwanted files and directories| DONE |
 
 
 ###June-06
