@@ -67,6 +67,11 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Add documentation to the identifiers class| --------- |
 | Cleaning up unwanted files and directories| --------- |
+| Change the output of contraction query | --------- |
+| Write tests for dead end contraction on OSM data| --------- |
+| Write tests for linear contraction on OSM data| --------- |
+| Write tests for combination of dead end and linear contraction on OSM data| --------- |
+
 
 ###June-06
 * Plan date: 06/06/2016
