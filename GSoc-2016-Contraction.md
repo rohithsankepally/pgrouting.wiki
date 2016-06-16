@@ -72,6 +72,9 @@ Welcome to the pgrouting wiki for contraction!
 | Write tests for linear contraction on OSM data| --------- |
 | Write tests for combination of dead end and linear contraction on OSM data| --------- |
 | Give different ids to each of the added edge during linear contraction | --------- |
+| Modify the conditions for dead end contraction | --------- |
+| Modify the conditions for linear contraction | --------- |
+| Meeting with my mentor on 16/06/2016 | DONE |
 | Import sample OSM data into a database using osm2pgrouting tool | DONE |
 | Add source and target columns to the contraction output | DONE |
 | Write code to add the contracted vertices of the edge to the vertex during dead end contraction | DONE |
