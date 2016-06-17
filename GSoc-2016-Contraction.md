@@ -71,8 +71,11 @@ Welcome to the pgrouting wiki for contraction!
 | Write tests for dead end contraction on OSM data| --------- |
 | Write tests for linear contraction on OSM data| --------- |
 | Write tests for combination of dead end and linear contraction on OSM data| --------- |
-| Give different ids to each of the added edge during linear contraction | --------- |
-| Modify the conditions for linear contraction | --------- |
+| Write demo sql file for linear contraction | --------- |
+| Clean up linear contraction class by removing unwanted functions | --------- |
+| Clean up contraction graph class by removing unwanted functions | --------- |
+| Give different ids to each of the added edge during linear contraction | DONE |
+| Modify the conditions for linear contraction | DONE |
 | Modify the conditions for dead end contraction | DONE |
 | Write demo sql file for dead end contraction | DONE |
 | Meeting with my mentor on 16/06/2016 | DONE |
