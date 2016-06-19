@@ -18,7 +18,9 @@
 * Completed reading a [paper](http://www.classes.cec.wustl.edu/~cse341/web/handouts/lecture14.pdf) on graph contraction given by mentor Vicky Vergara.
 
 ##What will I be working on next week?
-* Design and implement the structures and functions for the framework upon further analysis of dead end and linear contraction.
+* Adding extra conditions of dead end and linear contraction for an undirected graph.
+* Writing tests for dead end and linear contraction for an undirected graph.
+* Design the structures and functions for the framework.
 
 ##Did I meet with any stumbling blocks?
 * I had a problem in figuring out some conditions for dead end and linear contraction. After discussion with my mentor, my issue was resolved.
