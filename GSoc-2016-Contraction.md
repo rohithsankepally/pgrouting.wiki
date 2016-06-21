@@ -75,7 +75,7 @@ Welcome to the pgrouting wiki for contraction!
 | Write pgtap tests for linear contraction for directed graph with forbidden vertices| --------- |
 | Write pgtap tests for combination of dead end and linear contraction for directed graph without forbidden vertices| --------- |
 | Write pgtap tests for combination of dead end and linear contraction for directed graph with forbidden vertices| --------- |
-
+| Meeting with mentor on 21/06/2016| --------- |
 
 ##Detailed Plans
 
