@@ -85,6 +85,7 @@ Welcome to the pgrouting wiki for contraction!
 * Completed Date: 20/06/2016
 
 |TODO | status| 
+| -------------------------------------- | --------- |
 | Read a [paper](http://www.classes.cec.wustl.edu/~cse341/web/handouts/lecture14.pdf) on graph contraction | DONE |
 | Write demo sql file for linear contraction | DONE |
 | Clean up linear contraction class by removing unwanted functions | DONE |
