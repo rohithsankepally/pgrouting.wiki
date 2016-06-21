@@ -36,6 +36,7 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ###Period-1 
+   * [June-21](#june-21)
    * [June-14](#june-14)
    * [June-06](#june-06)
    * [May-30](#may-30)
@@ -44,6 +45,7 @@ Welcome to the pgrouting wiki for contraction!
 ###Period-2
 
 ##Status Reports
+  * [Weekly Report-4](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R4)
   * [Weekly Report-3](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R3)
   * [Weekly Report-2](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R2)
   * [Weekly Report-1](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R1)
@@ -57,20 +59,33 @@ Welcome to the pgrouting wiki for contraction!
  - Bjarne Stroustrup - C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
  - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
 
+###June-21
+* Plan date: 21/06/2016
+* overall STATUS: PENDING
+* Completed Date: 
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Write pgtap tests for checking argument types for the function | --------- |
+| Write pgtap tests for dead end contraction for directed graph without forbidden vertices| --------- |
+| Write pgtap tests for dead end contraction for directed graph with forbidden vertices| --------- |
+| Write pgtap tests for dead end contraction for undirected graph without forbidden vertices| --------- |
+| Write pgtap tests for dead end contraction for undirected graph with forbidden vertices| --------- |
+| Write pgtap tests for linear contraction for directed graph without forbidden vertices| --------- |
+| Write pgtap tests for linear contraction for directed graph with forbidden vertices| --------- |
+| Write pgtap tests for combination of dead end and linear contraction for directed graph without forbidden vertices| --------- |
+| Write pgtap tests for combination of dead end and linear contraction for directed graph with forbidden vertices| --------- |
+
+
 ##Detailed Plans
 
 ###June-14
 * Plan date: 14/06/2016
-* overall STATUS: PENDING
-* Completed Date:
+* overall STATUS: COMPLETED
+* Completed Date: 20/06/2016
 
-|TODO | status
-| -------------------------------------- | --------- |
-| Add documentation to the identifiers class| --------- |
-| Read a [paper](http://www.classes.cec.wustl.edu/~cse341/web/handouts/lecture14.pdf) on graph contraction | --------- |
-| Write tests for dead end contraction on OSM data| --------- |
-| Write tests for linear contraction on OSM data| --------- |
-| Write tests for combination of dead end and linear contraction on OSM data| --------- |
+|TODO | status| 
+| Read a [paper](http://www.classes.cec.wustl.edu/~cse341/web/handouts/lecture14.pdf) on graph contraction | DONE |
 | Write demo sql file for linear contraction | DONE |
 | Clean up linear contraction class by removing unwanted functions | DONE |
 | Clean up contraction graph class by removing unwanted functions | DONE |
