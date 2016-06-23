@@ -66,12 +66,12 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Write pgtap tests for dead end contraction for undirected graph without forbidden vertices| --------- |
-| Write pgtap tests for dead end contraction for undirected graph with forbidden vertices| --------- |
 | Write pgtap tests for linear contraction for directed graph without forbidden vertices| --------- |
 | Write pgtap tests for linear contraction for directed graph with forbidden vertices| --------- |
 | Write pgtap tests for combination of dead end and linear contraction for directed graph without forbidden vertices| --------- |
 | Write pgtap tests for combination of dead end and linear contraction for directed graph with forbidden vertices| --------- |
+| Write pgtap tests for dead end contraction for undirected graph without forbidden vertices| DONE |
+| Write pgtap tests for dead end contraction for undirected graph with forbidden vertices| DONE |
 | Write pgtap tests for dead end contraction for directed graph without forbidden vertices| DONE |
 | Write pgtap tests for dead end contraction for directed graph with forbidden vertices| DONE |
 | Write pgtap tests for checking argument types for the function | DONE |
