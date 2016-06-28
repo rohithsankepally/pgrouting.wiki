@@ -43,7 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
-   * [June-27](#june-27)
+   * [June-28](#june-28)
 
 ##Status Reports
   * [Weekly Report-5](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R5)
@@ -64,8 +64,8 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Detailed Plans
 
-###June-27
-* Plan date: 27/06/2016
+###June-28
+* Plan date: 28/06/2016
 * overall STATUS: PENDING
 * Completed Date: 
 
