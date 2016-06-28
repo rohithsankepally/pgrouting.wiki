@@ -43,6 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
+   * [June-27](#june-27)
 
 ##Status Reports
   * [Weekly Report-5](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R5)
@@ -59,6 +60,19 @@ Welcome to the pgrouting wiki for contraction!
  - Bjarne Stroustrup - The Essence of C++ https://www.youtube.com/watch?v=86xWVb4XIyE
  - Bjarne Stroustrup - C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
  - Google C++ Styleguide - https://google.github.io/styleguide/cppguide.html
+
+
+##Detailed Plans
+
+###June-27
+* Plan date: 27/06/2016
+* overall STATUS: PENDING
+* Completed Date: 
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Documentation for Identifiers class| --------- |
+| Write pgtap tests for testing contraction cycle | --------- |
 
 ###June-21
 * Plan date: 21/06/2016
@@ -77,8 +91,6 @@ Welcome to the pgrouting wiki for contraction!
 | Write pgtap tests for dead end contraction for directed graph with forbidden vertices| DONE |
 | Write pgtap tests for checking argument types for the function | DONE |
 | Meeting with mentor on 21/06/2016| DONE |
-
-##Detailed Plans
 
 ###June-14
 * Plan date: 14/06/2016
