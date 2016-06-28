@@ -73,6 +73,7 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Documentation for Identifiers class| --------- |
 | Write pgtap tests for testing contraction cycle | --------- |
+| Test contraction on workshop OSM data | --------- |
 
 ###June-21
 * Plan date: 21/06/2016
