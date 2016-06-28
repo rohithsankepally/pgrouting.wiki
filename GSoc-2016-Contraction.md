@@ -75,6 +75,14 @@ Welcome to the pgrouting wiki for contraction!
 | Write pgtap tests for testing contraction cycle | --------- |
 | Test contraction on workshop OSM data | --------- |
 
+### STEPS
+####Testing contraction cycle:
+- Run the contraction cycle twice on dead end contraction.
+  * Assert that in the second cycle of dead end contraction there is no dead end vertex.
+- Run the contraction cycle twice on linear contraction.
+  * Assert that in the second cycle of linear contraction there is no linear vertex.
+- Similarly run the contraction cycle for different combinations of dead end and linear contraction.
+
 ###June-21
 * Plan date: 21/06/2016
 * overall STATUS: COMPLETED
