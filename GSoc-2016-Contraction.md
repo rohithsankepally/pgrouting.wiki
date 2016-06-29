@@ -72,7 +72,8 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | Documentation for Identifiers class| --------- |
-| Write pgtap tests for testing contraction cycle | --------- |
+| Write pgtap tests to test contraction cycle for directed graphs| --------- |
+| Write pgtap tests to test contraction cycle for undirected graphs| --------- |
 | Test contraction on workshop OSM data | --------- |
 
 ### STEPS
