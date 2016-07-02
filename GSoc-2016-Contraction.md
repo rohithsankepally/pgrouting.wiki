@@ -67,8 +67,8 @@ Welcome to the pgrouting wiki for contraction!
 
 ###June-28
 * Plan date: 28/06/2016
-* overall STATUS: PENDING
-* Completed Date: 
+* overall STATUS: COMPLETED
+* Completed Date: 02/07/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -77,7 +77,6 @@ Welcome to the pgrouting wiki for contraction!
 | Analyse the contraction graph class and remove unwanted functions | DONE |
 | Write pgtap tests to test contraction cycle for directed graphs| DONE |
 | Write pgtap tests to test contraction cycle for undirected graphs| DONE |
-| Test contraction on workshop OSM data | --------- |
 
 ### STEPS
 ####Testing contraction cycle:
