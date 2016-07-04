@@ -44,6 +44,7 @@ Welcome to the pgrouting wiki for contraction!
 
 ###Period-2
    * [June-28](#june-28)
+   * [July-05](#july-05)
 
 ##Status Reports
   * [Weekly Report-6](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R6)
@@ -64,6 +65,19 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ##Detailed Plans
+
+
+###July-05
+* Plan date: 05/07/2016
+* overall STATUS: PENDING
+* Completed Date:
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Getting familiar with pl/pgsql | --------- |
+| Write a pl/pgsql query which returns the vertices present in the contracted graph | --------- |
+| Write a pl/pgsql function which returns the edge table of the contracted graph | --------- |
+
 
 ###June-28
 * Plan date: 28/06/2016
