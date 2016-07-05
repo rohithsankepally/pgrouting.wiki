@@ -43,8 +43,8 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
-   * [June-28](#june-28)
    * [July-05](#july-05)
+   * [June-28](#june-28)
 
 ##Status Reports
   * [Weekly Report-6](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R6)
