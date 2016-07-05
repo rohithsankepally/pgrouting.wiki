@@ -74,9 +74,12 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Getting familiar with pl/pgsql | --------- |
-| Write a pl/pgsql query which returns the vertices present in the contracted graph | --------- |
-| Write a pl/pgsql function which returns the edge table of the contracted graph | --------- |
+| Getting familiar with pl/pgsql | DONE |
+| Add is_contracted column and contracted vertices column to the edge and vertex tables | DONE |
+| Add shortcuts to the edge table along with contracted_vertices and is_contracted flag| DONE |
+| Update the vertex table with contracted vertices of each vertex| DONE |
+| Create a new edge and a vertex table which represent the contracted graph | --------- |
+
 
 
 ###June-28
