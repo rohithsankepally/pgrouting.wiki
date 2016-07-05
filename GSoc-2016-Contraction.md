@@ -74,14 +74,14 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Getting familiar with pl/pgsql | DONE |
-| Add is_contracted column and contracted vertices column to the edge and vertex tables | DONE |
-| Add shortcuts to the edge table along with contracted_vertices and is_contracted flag| DONE |
-| Update the vertex table with contracted vertices of each vertex| DONE |
 | Update the C/C++ code to add the cost column to the output of the contraction query | --------- |
 | Update the C/C++ code to store contracted vertices in an array instead of a string | --------- |
 | Update the pgTap tests due to change in the function signature| --------- |
 | Create a new edge and a vertex table which represent the contracted graph | --------- |
+| Getting familiar with pl/pgsql | DONE |
+| Add is_contracted column and contracted vertices column to the edge and vertex tables | DONE |
+| Add shortcuts to the edge table along with contracted_vertices and is_contracted flag| DONE |
+| Update the vertex table with contracted vertices of each vertex| DONE |
 
 
 ###June-28
