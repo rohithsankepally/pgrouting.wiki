@@ -85,6 +85,11 @@ Welcome to the pgrouting wiki for contraction!
 | Update the vertex table with contracted vertices of each vertex| DONE |
 
 
+### STEPS
+####Returning contracted vertices as an array:
+- Read the discussion in the [link](http://postgresql.nabble.com/C-Function-returning-a-tuple-with-a-float4-array-as-column-td3293099.html).
+- Follow the discussion with the mentor in gitter.
+
 ###June-28
 * Plan date: 28/06/2016
 * overall STATUS: COMPLETED
