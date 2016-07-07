@@ -76,6 +76,7 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Update the C/C++ code to store contracted vertices in an array instead of a string | --------- |
 | Update the pgTap tests due to change in the function signature| --------- |
+| Implement a function returns the contracted vertices of a vertex or edge | --------- |
 | Implement a function which expands the contracted graph | DONE |
 | Create a new edge and a vertex table which represent the contracted graph | DONE |
 | Update the C/C++ code to add the cost column to the output of the contraction query | DONE |
