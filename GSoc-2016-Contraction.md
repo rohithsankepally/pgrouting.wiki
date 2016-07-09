@@ -91,6 +91,7 @@ Welcome to the pgrouting wiki for contraction!
 ####Returning contracted vertices as an array:
 - Read the discussion in the [link](http://postgresql.nabble.com/C-Function-returning-a-tuple-with-a-float4-array-as-column-td3293099.html).
 - Follow the discussion with the mentor in gitter on 06/07/2016.
+
 ####Updating pgTap tests:
 - Adjust pgtap tests of dead end contraction in directed graph to latest signature.
 - Adjust pgtap tests of dead end contraction in undirected graph to latest signature.
