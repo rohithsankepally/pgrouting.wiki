@@ -12,5 +12,5 @@
 * Write the user documentation of the classes implemented so far.
 
 ##Did I meet with any stumbling blocks?
-* No
+* I faced an issue in comparing arrays while adjusting the pgTap tests to the latest signature. My mentor Vicky Vergara helped me resolve the issue. 
 * At the moment I’m not blocked.
