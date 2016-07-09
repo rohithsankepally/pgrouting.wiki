@@ -47,6 +47,7 @@ Welcome to the pgrouting wiki for contraction!
    * [June-28](#june-28)
 
 ##Status Reports
+  * [Weekly Report-7](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R7)
   * [Weekly Report-6](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R6)
   * [Weekly Report-5](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R5)
   * [Weekly Report-4](https://github.com/sankepallyrohithreddy/pgrouting/wiki/GSoc-2016-Contraction-R4)
