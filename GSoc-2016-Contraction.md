@@ -75,7 +75,7 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Update the pgTap tests due to change in the function signature| --------- |
+| Update the pgTap tests due to change in the function signature| DONE |
 | Implement a function which expands the contracted graph | DONE |
 | Create a new edge and a vertex table which represent the contracted graph | DONE |
 | Update the C/C++ code to store contracted vertices in an array instead of a string | DONE |
@@ -91,6 +91,11 @@ Welcome to the pgrouting wiki for contraction!
 ####Returning contracted vertices as an array:
 - Read the discussion in the [link](http://postgresql.nabble.com/C-Function-returning-a-tuple-with-a-float4-array-as-column-td3293099.html).
 - Follow the discussion with the mentor in gitter on 06/07/2016.
+####Updating pgTap tests:
+- Adjust pgtap tests of dead end contraction in directed graph to latest signature.
+- Adjust pgtap tests of dead end contraction in undirected graph to latest signature.
+- Adjust pgtap tests of linear contraction in directed graph to latest signature.
+- Adjust pgtap tests of linear contraction in undirected graph to latest signature.
 
 ###June-28
 * Plan date: 28/06/2016
