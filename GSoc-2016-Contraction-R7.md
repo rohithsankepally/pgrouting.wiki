@@ -3,8 +3,9 @@
 
 ##What did I do this week?
 * Getting familiar with pl/pgsql.
-* Updated the code to store contracted vertices in an array instead of a string.
-* Updated the code to add the cost column to the output of the contraction query.
+* Signature change of the contraction function.
+  - Updated the code to store contracted vertices in an array instead of a string.
+  - Updated the code to add the cost column to the output of the contraction query.
 * Wrote a pl/pgsql script which expands the contracted graph.
 * Update the pgTap tests due to change in the function signature.
 
