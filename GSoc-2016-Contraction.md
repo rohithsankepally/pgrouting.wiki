@@ -76,6 +76,10 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | Update the pgTap tests using sample graph| DONE |
+| Updated the documentation of Identifiers class and eliminated doxygen errors | DONE |
+| Updated the documentation of contraction class and eliminated doxygen errors | DONE |
+| Updated the documentation of contraction graph class and eliminated doxygen errors | DONE |
+
 
 ###July-05
 * Plan date: 05/07/2016
