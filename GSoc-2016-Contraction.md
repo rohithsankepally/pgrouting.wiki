@@ -70,8 +70,8 @@ Welcome to the pgrouting wiki for contraction!
 
 ###July-11
 * Plan date: 11/07/2016
-* overall STATUS: PENDING
-* Completed Date: 
+* overall STATUS: COMPLETED
+* Completed Date: 17/07/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
@@ -80,7 +80,7 @@ Welcome to the pgrouting wiki for contraction!
 | Updated the documentation of contraction class and eliminated doxygen errors | DONE |
 | Updated the documentation of contraction graph class and eliminated doxygen errors | DONE |
 | Getting familiar with how query results can be used in documentation | DONE |
-| Wrote documentation of contraction class | DONE |
+| Wrote user documentation of contraction class | DONE |
 
 
 ###July-05
