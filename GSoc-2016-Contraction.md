@@ -79,6 +79,8 @@ Welcome to the pgrouting wiki for contraction!
 | Updated the documentation of Identifiers class and eliminated doxygen errors | DONE |
 | Updated the documentation of contraction class and eliminated doxygen errors | DONE |
 | Updated the documentation of contraction graph class and eliminated doxygen errors | DONE |
+| Getting familiar with how query results can be used in documentation | DONE |
+| Wrote documentation of contraction class | DONE |
 
 
 ###July-05
