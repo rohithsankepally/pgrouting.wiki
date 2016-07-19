@@ -43,6 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
+   * [July-19](#july-19)
    * [July-11](#july-11)
    * [July-05](#july-05)
    * [June-28](#june-28)
@@ -68,6 +69,16 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ##Detailed Plans
+
+###July-19
+* Plan date: 19/07/2016
+* overall STATUS: PENDING
+* Completed Date: 
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Added documentation for the proof of concept in the proposal | DONE |
+| Added a test sql file which contains the queries used by the documentation for proof of concept | DONE |
 
 ###July-11
 * Plan date: 11/07/2016
