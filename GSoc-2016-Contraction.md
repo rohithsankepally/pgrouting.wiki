@@ -81,6 +81,8 @@ Welcome to the pgrouting wiki for contraction!
 | Added a test sql file which contains the queries used by the documentation for proof of concept | DONE |
 | Debug appveyor error | DONE |
 | Perform contraction on very large vertex and edge ids to check types | --------- |
+| Update the user documentation | --------- |
+| Update the developers documentation | --------- |
 
 
 ###July-11
