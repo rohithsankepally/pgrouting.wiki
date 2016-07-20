@@ -79,6 +79,8 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Added documentation for the proof of concept in the proposal | DONE |
 | Added a test sql file which contains the queries used by the documentation for proof of concept | DONE |
+| Debug appveyor error | --------- |
+
 
 ###July-11
 * Plan date: 11/07/2016
