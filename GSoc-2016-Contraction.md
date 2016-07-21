@@ -80,7 +80,7 @@ Welcome to the pgrouting wiki for contraction!
 | Added documentation for the proof of concept in the proposal | DONE |
 | Added a test sql file which contains the queries used by the documentation for proof of concept | DONE |
 | Debug appveyor error | DONE |
-| Perform contraction on very large vertex and edge ids to check types | --------- |
+| Perform contraction on very large vertex and edge ids to check types | DONE |
 | Update the user documentation | --------- |
 | Update the developers documentation | --------- |
 
