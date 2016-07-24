@@ -5,7 +5,11 @@
 * Discussion with the mentor regarding bugs in appveyor build on 20/07/2016.
 * Solved bugs due to data types.
 * Updated the user documentation of contraction. 
-* Updated code files to ensure a successful build in travis, appveyor and jenkins.
+* Updated code files to ensure a successful build in 
+  - Travis
+  - Appveyor
+  - Jenkins
+  - Ubuntu(precise and trusty)
 
 ##What will I be working on next week?
 * Write the developers and users documentation.
