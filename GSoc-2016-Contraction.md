@@ -79,8 +79,8 @@ Welcome to the pgrouting wiki for contraction!
 
 |TODO | status
 | -------------------------------------- | --------- |
-| Signature change | --------- |
-| Change the numbers of contraction order | --------- |
+| Signature change | DONE |
+| Change the number that represent dead end and linear contraction in the contraction order | DONE |
 | Modify the result files according to the new signature | --------- |
 | Modify the pgTap according to the new signature | --------- |
 
