@@ -43,6 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
+   * [message form mentor July26](message-posted-form-the-mentor-on-july-26)
    * [July-19](#july-19)
    * [July-11](#july-11)
    * [July-05](#july-05)
@@ -70,6 +71,30 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ##Detailed Plans
+
+### message posted form the mentor on july 26
+
+Message from Virginia Vergara:
+
+Documentation can be updated after I make the alpha, but signature can not, so this is urgent:
+
+- put the underscore to _pgr_contractGraph
+- write the pgr_contractGaph (whith out the underscore) with the different order but all the columns
+  - So the only pgtap tests that will fail are the ones that test the types of the results, all the documentation tests will fail and the generated documentation will change
+```
+tools/testers/algorithm-tester.pl -documentation -alg contraction
+```
+- vi test.conf    and put all tests in the nontested section and except "sampleData"
+- vi sampleData.result    and delete everything
+```
+tools/testers/algorithm-tester.pl -alg contraction
+```
+- copy/paste the results into sampleData.result and `:s%/> //` to remove the "> "
+- then you put another test in the tests section and do the same until you finish all tests
+
+please before you work on the documentation stuff, make the changes of the signature & the changes of the tests & the documentation queries
+
+
 
 ###July-19
 * Plan date: 19/07/2016
