@@ -43,7 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
-   * [message form mentor July26](message-posted-form-the-mentor-on-july-26)
+   * [July-26](#july-26)
    * [July-19](#july-19)
    * [July-11](#july-11)
    * [July-05](#july-05)
@@ -72,7 +72,19 @@ Welcome to the pgrouting wiki for contraction!
 
 ##Detailed Plans
 
-### message posted form the mentor on july 26
+###July-26
+* Plan date: 26/07/2016
+* overall STATUS: PENDING
+* Completed Date:
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Signature change | --------- |
+| Change the numbers of contraction order | --------- |
+| Modify the result files according to the new signature | --------- |
+| Modify the pgTap according to the new signature | --------- |
+
+#### Message posted from the mentor on July 26
 
 Message from Virginia Vergara:
 
