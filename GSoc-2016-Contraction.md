@@ -81,9 +81,11 @@ Welcome to the pgrouting wiki for contraction!
 | -------------------------------------- | --------- |
 | Signature change | DONE |
 | Change the number that represent dead end and linear contraction in the contraction order | DONE |
-| Modify the result files according to the new signature | --------- |
-| Modify the pgTap according to the new signature | --------- |
-
+| Modify the result files according to the new signature | DONE |
+| Modify the pgTap according to the new signature | DONE |
+| Modify the pgTap according to the new signature | DONE |
+| Fixed memory leak by freeing the memory of contracted vertices | DONE |
+| Linting the code according to the standard code [guideline](https://google.github.io/styleguide/cppguide.html) | DONE |
 #### Message posted from the mentor on July 26
 
 Message from Virginia Vergara:
