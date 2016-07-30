@@ -2,13 +2,14 @@
 * Update the user and developer documentation of contraction class.
 
 ##What did I do this week?
-* Discussion with the mentor regarding bugs in appveyor build on 20/07/2016.
+* Discussion with the mentor regarding change in the output of contraction function on 27/07/2016.
+* Discussion with the mentor regarding signature change of contraction function on 29/07/2016.
+* Changed the output of contraction function.
 * Signature change of contraction function.
-* Changing the output of contraction function.
-* Modify the result files according to the new signature
-* Modify the pgTap according to the new signature
+* Modify the result files according to the new signature.
+* Modify the pgTap according to the new signature.
 * Fixed memory leak.
-* Linting the code according to the standard code [guideline](https://google.github.io/styleguide/cppguide.html). 
+* Linting the code according to the standard code [guideline](https://google.github.io/styleguide/cppguide.html).
 
 ##What will I be working on next week?
 * Write the developers and users documentation.
