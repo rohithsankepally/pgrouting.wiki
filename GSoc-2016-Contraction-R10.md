@@ -6,8 +6,8 @@
 * Discussion with the mentor regarding signature change of contraction function on 29/07/2016.
 * Changed the output of contraction function.
 * Signature change of contraction function.
-* Modify the result files according to the new signature.
-* Modify the pgTap according to the new signature.
+* Modify the result files according to the latest signature.
+* Modify the pgTap tests according to the latest signature.
 * Fixed memory leak.
 * Linting the code according to the standard code [guideline](https://google.github.io/styleguide/cppguide.html).
 
