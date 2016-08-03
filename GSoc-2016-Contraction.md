@@ -43,6 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
+   * [August-2](#aug-2)
    * [July-26](#july-26)
    * [July-19](#july-19)
    * [July-11](#july-11)
@@ -72,6 +73,15 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ##Detailed Plans
+
+###August-2
+* Plan date: 02/08/2016
+* overall STATUS: PENDING
+* Completed Date: 
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Remove unwanted code and unused files | --------- |
 
 ###July-26
 * Plan date: 26/07/2016
