@@ -43,7 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
-   * [August-2](#aug-2)
+   * [August-2](#august-2)
    * [July-26](#july-26)
    * [July-19](#july-19)
    * [July-11](#july-11)
