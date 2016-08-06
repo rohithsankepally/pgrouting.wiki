@@ -82,7 +82,8 @@ Welcome to the pgrouting wiki for contraction!
 |TODO | status
 | -------------------------------------- | --------- |
 | Remove unwanted code and unused files | DONE |
-| Updating the user documentation | --------- |
+| Updating the user documentation | DONE |
+| Updating the developer documentation | --------- |
 
 ###July-26
 * Plan date: 26/07/2016
