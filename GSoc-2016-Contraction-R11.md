@@ -7,7 +7,6 @@
 * Removed unwanted code and unused files
 * Updated the user documentation
 * Updated the developer documentation.
-* Updated the developer documentation.
 
 ##What will I be working on next week?
 * Update the developers and users documentation.
