@@ -4,8 +4,9 @@
 ##What did I do this week?
 * Discussion with the mentor regarding user documentation of contraction function on 04/07/2016.
 * Discussion with the mentor regarding developer documentation of contraction function on 05/07/2016.
-* Removed unwanted code and unused files
-* Updated the user documentation
+* Removed unwanted code and unused files.
+* Worked on pgRouting workshop.
+* Updated the user documentation.
 * Updated the developer documentation.
 
 ##What will I be working on next week?
