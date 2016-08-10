@@ -77,14 +77,14 @@ Welcome to the pgrouting wiki for contraction!
 
 ###August-2
 * Plan date: 02/08/2016
-* overall STATUS: PENDING
-* Completed Date: 
+* overall STATUS: COMPLETED
+* Completed Date: 07/08/2016
 
 |TODO | status
 | -------------------------------------- | --------- |
 | Remove unwanted code and unused files | DONE |
 | Updating the user documentation | DONE |
-| Updating the developer documentation | --------- |
+| Updating the developer documentation | DONE |
 
 ###July-26
 * Plan date: 26/07/2016
