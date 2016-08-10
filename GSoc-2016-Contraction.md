@@ -43,6 +43,7 @@ Welcome to the pgrouting wiki for contraction!
    * [May-24](#may-24)
 
 ###Period-2
+   * [August-9](#august-9)
    * [August-2](#august-2)
    * [July-26](#july-26)
    * [July-19](#july-19)
@@ -74,6 +75,21 @@ Welcome to the pgrouting wiki for contraction!
 
 
 ##Detailed Plans
+
+###August-9
+* Plan date: 09/08/2016
+* overall STATUS: PENDING
+* Completed Date: 
+
+|TODO | status
+| -------------------------------------- | --------- |
+| Add description for dead end contraction with visual examples to the user documentation | --------- |
+| Add description for linear contraction with visual examples to the user documentation | --------- |
+| Add description about the contraction cycle to the user documentation | --------- |
+| Add explanations to the additional examples | --------- |
+| Getting familiar with graphviz to generate visual examples | --------- |
+
+
 
 ###August-2
 * Plan date: 02/08/2016
